@@ -5,7 +5,7 @@
     "midExamEndDate": "2026-11-29",
     "finalExamStartDate": "2026-12-28",
     "finalExamEndDate": "2027-01-15",
-    "lastUpdated": "2026-11-28T15:09:26.261802+00:00",
+    "lastUpdated": "2026-11-29T15:12:02.665682+00:00",
     "semester": "Fall2026",
     "sources": {
       "midterm": {
@@ -18466,20 +18466,6 @@
       "finalExamSource": "cdn"
     },
     {
-      "courseCode": "ENG102",
-      "sectionName": "06",
-      "sectionId": 189188,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-21",
-      "midExamTime": "11:00:00",
-      "midExamRoom": null,
-      "midExamSource": "cdn",
-      "finalExamDate": "2027-01-07",
-      "finalExamTime": "11:00:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
       "courseCode": "EEE283",
       "sectionName": "03",
       "sectionId": 190910,
@@ -18882,20 +18868,6 @@
       "midExamSource": "pdf",
       "finalExamDate": "2027-01-10",
       "finalExamTime": "14:00:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
-      "courseCode": "ENG367",
-      "sectionName": "01",
-      "sectionId": 190718,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-24",
-      "midExamTime": "11:00:00",
-      "midExamRoom": null,
-      "midExamSource": "cdn",
-      "finalExamDate": "2027-01-10",
-      "finalExamTime": "11:00:00",
       "finalExamRoom": null,
       "finalExamSource": "cdn"
     },
@@ -19386,6 +19358,34 @@
       "midExamSource": "pdf",
       "finalExamDate": "2027-01-07",
       "finalExamTime": "14:00:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "ENG367",
+      "sectionName": "01",
+      "sectionId": 190718,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-24",
+      "midExamTime": "11:00:00",
+      "midExamRoom": null,
+      "midExamSource": "cdn",
+      "finalExamDate": "2027-01-10",
+      "finalExamTime": "11:00:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "ENG102",
+      "sectionName": "06",
+      "sectionId": 189188,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-21",
+      "midExamTime": "11:00:00",
+      "midExamRoom": null,
+      "midExamSource": "cdn",
+      "finalExamDate": "2027-01-07",
+      "finalExamTime": "11:00:00",
       "finalExamRoom": null,
       "finalExamSource": "cdn"
     },
