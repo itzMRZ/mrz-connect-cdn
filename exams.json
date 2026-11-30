@@ -5,7 +5,7 @@
     "midExamEndDate": "2026-11-29",
     "finalExamStartDate": "2026-12-28",
     "finalExamEndDate": "2027-01-15",
-    "lastUpdated": "2026-11-29T15:12:02.665682+00:00",
+    "lastUpdated": "2026-11-30T18:33:07.567561+00:00",
     "semester": "Fall2026",
     "sources": {
       "midterm": {
@@ -17850,20 +17850,6 @@
       "finalExamSource": "cdn"
     },
     {
-      "courseCode": "ECO101",
-      "sectionName": "26",
-      "sectionId": 189081,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-22",
-      "midExamTime": "10:30-12:00",
-      "midExamRoom": "07H-31C",
-      "midExamSource": "pdf",
-      "finalExamDate": "2027-01-08",
-      "finalExamTime": "11:00:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
       "courseCode": "CSE250",
       "sectionName": "08",
       "sectionId": 190928,
@@ -18130,20 +18116,6 @@
       "finalExamSource": "cdn"
     },
     {
-      "courseCode": "HUM207",
-      "sectionName": "01",
-      "sectionId": 190833,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-26",
-      "midExamTime": "11:00:00",
-      "midExamRoom": null,
-      "midExamSource": "cdn",
-      "finalExamDate": "2027-01-12",
-      "finalExamTime": "11:00:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
       "courseCode": "ENG113",
       "sectionName": "04",
       "sectionId": 190678,
@@ -18153,20 +18125,6 @@
       "midExamRoom": "AN2-04C",
       "midExamSource": "pdf",
       "finalExamDate": "2027-01-09",
-      "finalExamTime": "08:30:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
-      "courseCode": "ENG113",
-      "sectionName": "01",
-      "sectionId": 190675,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-25",
-      "midExamTime": "08:30-10:00",
-      "midExamRoom": "08A-05C",
-      "midExamSource": "pdf",
-      "finalExamDate": "2027-01-11",
       "finalExamTime": "08:30:00",
       "finalExamRoom": null,
       "finalExamSource": "cdn"
@@ -19418,6 +19376,34 @@
       "finalExamSource": "cdn"
     },
     {
+      "courseCode": "ECO101",
+      "sectionName": "26",
+      "sectionId": 189081,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-22",
+      "midExamTime": "10:30-12:00",
+      "midExamRoom": "07H-31C",
+      "midExamSource": "pdf",
+      "finalExamDate": "2027-01-08",
+      "finalExamTime": "11:00:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "ENG113",
+      "sectionName": "01",
+      "sectionId": 190675,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-25",
+      "midExamTime": "08:30-10:00",
+      "midExamRoom": "08A-05C",
+      "midExamSource": "pdf",
+      "finalExamDate": "2027-01-11",
+      "finalExamTime": "08:30:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
       "courseCode": "CSE421",
       "sectionName": "21",
       "sectionId": 189876,
@@ -19428,6 +19414,20 @@
       "midExamSource": "pdf",
       "finalExamDate": "2027-01-07",
       "finalExamTime": "14:00:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "HUM207",
+      "sectionName": "01",
+      "sectionId": 190833,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-26",
+      "midExamTime": "11:00:00",
+      "midExamRoom": null,
+      "midExamSource": "cdn",
+      "finalExamDate": "2027-01-12",
+      "finalExamTime": "11:00:00",
       "finalExamRoom": null,
       "finalExamSource": "cdn"
     },
