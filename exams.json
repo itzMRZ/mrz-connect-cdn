@@ -5,7 +5,7 @@
     "midExamEndDate": "2026-11-29",
     "finalExamStartDate": "2026-12-28",
     "finalExamEndDate": "2027-01-15",
-    "lastUpdated": "2026-11-30T18:33:07.567561+00:00",
+    "lastUpdated": "2026-12-02T01:25:46.038464+00:00",
     "semester": "Fall2026",
     "sources": {
       "midterm": {
@@ -18494,20 +18494,6 @@
       "finalExamSource": "cdn"
     },
     {
-      "courseCode": "CSE220",
-      "sectionName": "04",
-      "sectionId": 189480,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-22",
-      "midExamTime": "12:30-14:00",
-      "midExamRoom": "08F-21C",
-      "midExamSource": "pdf",
-      "finalExamDate": "2027-01-08",
-      "finalExamTime": "14:00:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
       "courseCode": "GSC110",
       "sectionName": "01",
       "sectionId": 191520,
@@ -20072,6 +20058,20 @@
       "midExamSource": "cdn",
       "finalExamDate": "2027-01-07",
       "finalExamTime": "11:00:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "CSE220",
+      "sectionName": "04",
+      "sectionId": 189480,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-22",
+      "midExamTime": "12:30-14:00",
+      "midExamRoom": "08F-21C",
+      "midExamSource": "pdf",
+      "finalExamDate": "2027-01-08",
+      "finalExamTime": "14:00:00",
       "finalExamRoom": null,
       "finalExamSource": "cdn"
     },
