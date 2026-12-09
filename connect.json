@@ -3,15 +3,15 @@
     "firstSectionId": 188960,
     "lastSectionId": 192009,
     "totalSections": 2133,
-    "totalConsumedSeats": 64351,
-    "totalEmptySeats": 7039,
+    "totalConsumedSeats": 64349,
+    "totalEmptySeats": 7041,
     "totalCapacity": 71390,
     "midExamStartDate": "2026-11-07",
     "midExamEndDate": "2026-11-29",
     "finalExamStartDate": "2026-12-28",
     "finalExamEndDate": "2027-01-15",
-    "lastUpdated": "2026-12-08T17:45:45.927692+00:00",
-    "version": "2.155.0"
+    "lastUpdated": "2026-12-09T20:04:09.872683+00:00",
+    "version": "2.156.0"
   },
   "sections": [
     {
@@ -614,6 +614,65 @@
       "labRoomName": null,
       "preRegLabSchedule": null,
       "preRegSchedule": "SATURDAY(9:30 AM-10:50 AM-09H-35C)\nTHURSDAY(9:30 AM-10:50 AM-09H-35C)"
+    },
+    {
+      "academicDegree": "UNDERGRADUATE",
+      "capacity": 38,
+      "consumedSeat": 17,
+      "courseCode": "CSE360",
+      "courseCredit": 3,
+      "courseId": 424,
+      "courseType": "THEORY",
+      "faculties": "ASA",
+      "parentSectionId": null,
+      "roomName": "09C-16T",
+      "roomNumber": "09C-16T",
+      "sectionId": 189740,
+      "sectionName": "01",
+      "sectionSchedule": {
+        "classPairId": null,
+        "classSlotId": null,
+        "midExamDate": "2026-11-23",
+        "classEndDate": "2027-01-04",
+        "finalExamDate": "2027-01-09",
+        "midExamDetail": "Nov 23, 2026 4:30 PM - 6:30 PM",
+        "classSchedules": [
+          {
+            "day": "MONDAY",
+            "endTime": "16:50:00",
+            "startTime": "15:30:00"
+          },
+          {
+            "day": "WEDNESDAY",
+            "endTime": "16:50:00",
+            "startTime": "15:30:00"
+          }
+        ],
+        "classStartDate": "2026-10-03",
+        "midExamEndTime": "18:30:00",
+        "finalExamDetail": "Jan 9, 2027 4:30 PM - 6:30 PM",
+        "finalExamEndTime": "18:30:00",
+        "midExamStartTime": "16:30:00",
+        "finalExamStartTime": "16:30:00"
+      },
+      "sectionType": "OTHER",
+      "semesterSessionId": 20263,
+      "courseName": "COMPUTER INTERFACING",
+      "prerequisiteCourses": "(CSE341)",
+      "labSchedules": [
+        {
+          "startTime": "11:00:00",
+          "endTime": "13:50:00",
+          "day": "TUESDAY"
+        }
+      ],
+      "labSectionId": 189741,
+      "labCourseCode": "CSE360L",
+      "labFaculties": "TBA",
+      "labName": "COMPUTER INTERFACING LAB",
+      "labRoomName": "12B-19L",
+      "preRegLabSchedule": "TUESDAY(11:00 AM-1:50 PM-12B-19L)",
+      "preRegSchedule": "MONDAY(3:30 PM-4:50 PM-09C-16T)\nWEDNESDAY(3:30 PM-4:50 PM-09C-16T)"
     },
     {
       "academicDegree": "UNDERGRADUATE",
@@ -61554,7 +61613,7 @@
     {
       "academicDegree": "UNDERGRADUATE",
       "capacity": 37,
-      "consumedSeat": 35,
+      "consumedSeat": 34,
       "courseCode": "MKT201",
       "courseCredit": 3,
       "courseId": 425,
@@ -62274,7 +62333,7 @@
       "courseCredit": 3,
       "courseId": 145,
       "courseType": "THEORY",
-      "faculties": "SKBR",
+      "faculties": "NHD",
       "parentSectionId": null,
       "roomName": "08A-04C",
       "roomNumber": "08A-04C",
@@ -80973,7 +81032,7 @@
     {
       "academicDegree": "UNDERGRADUATE",
       "capacity": 30,
-      "consumedSeat": 25,
+      "consumedSeat": 24,
       "courseCode": "POL101",
       "courseCredit": 3,
       "courseId": 1525,
@@ -82824,7 +82883,7 @@
       "courseCredit": 3,
       "courseId": 145,
       "courseType": "THEORY",
-      "faculties": "IAA",
+      "faculties": "NHD",
       "parentSectionId": null,
       "roomName": "08A-04C",
       "roomNumber": "08A-04C",
@@ -92925,28 +92984,28 @@
       "sectionSchedule": {
         "classPairId": 2,
         "classSlotId": 13093,
-        "finalExamDate": "2027-01-10",
-        "finalExamStartTime": "11:00:00",
-        "finalExamEndTime": "13:00:00",
         "midExamDate": "2026-11-24",
-        "midExamStartTime": "11:00:00",
-        "midExamEndTime": "13:00:00",
-        "finalExamDetail": "Sunday, January 10, 2027 11:00 AM - 1:00 PM",
-        "midExamDetail": "Tuesday, November 24, 2026 11:00 AM - 1:00 PM",
-        "classStartDate": "2026-10-03",
         "classEndDate": "2027-01-04",
+        "finalExamDate": "2027-01-10",
+        "midExamDetail": "Tuesday, November 24, 2026 11:00 AM - 1:00 PM",
         "classSchedules": [
           {
-            "startTime": "12:30:00",
+            "day": "SUNDAY",
             "endTime": "13:50:00",
-            "day": "SUNDAY"
+            "startTime": "12:30:00"
           },
           {
-            "startTime": "12:30:00",
+            "day": "TUESDAY",
             "endTime": "13:50:00",
-            "day": "TUESDAY"
+            "startTime": "12:30:00"
           }
-        ]
+        ],
+        "classStartDate": "2026-10-03",
+        "midExamEndTime": "13:00:00",
+        "finalExamDetail": "Sunday, January 10, 2027 11:00 AM - 1:00 PM",
+        "finalExamEndTime": "13:00:00",
+        "midExamStartTime": "11:00:00",
+        "finalExamStartTime": "11:00:00"
       },
       "sectionType": "OTHER",
       "semesterSessionId": 20263,
@@ -98518,7 +98577,7 @@
       "courseCredit": 3,
       "courseId": 1674,
       "courseType": "THEORY",
-      "faculties": "SMC",
+      "faculties": "NHD",
       "parentSectionId": null,
       "roomName": "08A-01C",
       "roomNumber": "08A-01C",
@@ -100612,59 +100671,6 @@
     },
     {
       "academicDegree": "UNDERGRADUATE",
-      "capacity": 35,
-      "consumedSeat": 30,
-      "courseCode": "EEE309",
-      "courseCredit": 3,
-      "courseId": 1913,
-      "courseType": "THEORY",
-      "faculties": "ASHQ",
-      "parentSectionId": null,
-      "roomName": "AN1-08C",
-      "roomNumber": "AN1-08C",
-      "sectionId": 191008,
-      "sectionName": "02",
-      "sectionSchedule": {
-        "classPairId": 3,
-        "classSlotId": 13091,
-        "midExamDate": "2026-11-26",
-        "classEndDate": "2027-01-04",
-        "finalExamDate": "2027-01-12",
-        "midExamDetail": "Thursday, November 26, 2026 8:30 AM - 10:30 AM",
-        "classSchedules": [
-          {
-            "day": "MONDAY",
-            "endTime": "10:50:00",
-            "startTime": "09:30:00"
-          },
-          {
-            "day": "WEDNESDAY",
-            "endTime": "10:50:00",
-            "startTime": "09:30:00"
-          }
-        ],
-        "classStartDate": "2026-10-03",
-        "midExamEndTime": "10:30:00",
-        "finalExamDetail": "Tuesday, January 12, 2027 8:30 AM - 10:30 AM",
-        "finalExamEndTime": "10:30:00",
-        "midExamStartTime": "08:30:00",
-        "finalExamStartTime": "08:30:00"
-      },
-      "sectionType": "OTHER",
-      "semesterSessionId": 20263,
-      "courseName": "SEMICONDUCTOR DEVICE PHYSICS",
-      "prerequisiteCourses": "(EEE205 AND EEE205L) OR (APE205 AND EEE205L)",
-      "labSchedules": null,
-      "labSectionId": null,
-      "labCourseCode": null,
-      "labFaculties": null,
-      "labName": null,
-      "labRoomName": null,
-      "preRegLabSchedule": null,
-      "preRegSchedule": "MONDAY(9:30 AM-10:50 AM-AN1-08C)\nWEDNESDAY(9:30 AM-10:50 AM-AN1-08C)"
-    },
-    {
-      "academicDegree": "UNDERGRADUATE",
       "capacity": 37,
       "consumedSeat": 37,
       "courseCode": "MIS449",
@@ -101193,59 +101199,6 @@
       "labRoomName": null,
       "preRegLabSchedule": null,
       "preRegSchedule": "MONDAY(9:30 AM-10:50 AM-AN2-03C)\nWEDNESDAY(9:30 AM-10:50 AM-AN2-03C)"
-    },
-    {
-      "academicDegree": "UNDERGRADUATE",
-      "capacity": 38,
-      "consumedSeat": 38,
-      "courseCode": "CSE470",
-      "courseCredit": 3,
-      "courseId": 594,
-      "courseType": "THEORY",
-      "faculties": "NAFR",
-      "parentSectionId": null,
-      "roomName": "09A-01C",
-      "roomNumber": "09A-01C",
-      "sectionId": 190053,
-      "sectionName": "08",
-      "sectionSchedule": {
-        "classPairId": null,
-        "classSlotId": null,
-        "midExamDate": "2026-11-25",
-        "classEndDate": "2027-01-04",
-        "finalExamDate": "2027-01-11",
-        "midExamDetail": "Nov 25, 2026 4:30 PM - 6:30 PM",
-        "classSchedules": [
-          {
-            "day": "MONDAY",
-            "endTime": "10:50:00",
-            "startTime": "09:30:00"
-          },
-          {
-            "day": "WEDNESDAY",
-            "endTime": "10:50:00",
-            "startTime": "09:30:00"
-          }
-        ],
-        "classStartDate": "2026-10-03",
-        "midExamEndTime": "18:30:00",
-        "finalExamDetail": "Jan 11, 2027 4:30 PM - 6:30 PM",
-        "finalExamEndTime": "18:30:00",
-        "midExamStartTime": "16:30:00",
-        "finalExamStartTime": "16:30:00"
-      },
-      "sectionType": "OTHER",
-      "semesterSessionId": 20263,
-      "courseName": "SOFTWARE ENGINEERING",
-      "prerequisiteCourses": "(CSE370)",
-      "labSchedules": null,
-      "labSectionId": null,
-      "labCourseCode": null,
-      "labFaculties": null,
-      "labName": null,
-      "labRoomName": null,
-      "preRegLabSchedule": null,
-      "preRegSchedule": "MONDAY(9:30 AM-10:50 AM-09A-01C)\nWEDNESDAY(9:30 AM-10:50 AM-09A-01C)"
     },
     {
       "academicDegree": "UNDERGRADUATE",
@@ -101790,65 +101743,6 @@
       "labRoomName": "09F-26L",
       "preRegLabSchedule": "WEDNESDAY(2:00 PM-4:50 PM-09F-26L)",
       "preRegSchedule": "SATURDAY(8:00 AM-9:20 AM-09C-13C)\nTHURSDAY(8:00 AM-9:20 AM-09C-13C)"
-    },
-    {
-      "academicDegree": "UNDERGRADUATE",
-      "capacity": 40,
-      "consumedSeat": 39,
-      "courseCode": "MAT120",
-      "courseCredit": 3,
-      "courseId": 865,
-      "courseType": "THEORY",
-      "faculties": "MFA",
-      "parentSectionId": null,
-      "roomName": "12A-10C",
-      "roomNumber": "12A-10C",
-      "sectionId": 191364,
-      "sectionName": "07",
-      "sectionSchedule": {
-        "classPairId": null,
-        "classSlotId": null,
-        "midExamDate": "2026-11-28",
-        "classEndDate": "2027-01-04",
-        "finalExamDate": "2027-01-13",
-        "midExamDetail": "Nov 28, 2026 2:00 PM - 4:00 PM",
-        "classSchedules": [
-          {
-            "day": "MONDAY",
-            "endTime": "12:20:00",
-            "startTime": "11:00:00"
-          },
-          {
-            "day": "WEDNESDAY",
-            "endTime": "12:20:00",
-            "startTime": "11:00:00"
-          }
-        ],
-        "classStartDate": "2026-10-03",
-        "midExamEndTime": "16:00:00",
-        "finalExamDetail": "Jan 13, 2027 2:00 PM - 4:00 PM",
-        "finalExamEndTime": "16:00:00",
-        "midExamStartTime": "14:00:00",
-        "finalExamStartTime": "14:00:00"
-      },
-      "sectionType": "OTHER",
-      "semesterSessionId": 20263,
-      "courseName": "MATHEMATICS II: INTEGRAL CALCULUS & DIFFERENTIAL EQUATIONS",
-      "prerequisiteCourses": "(MAT110)",
-      "labSchedules": [
-        {
-          "startTime": "11:00:00",
-          "endTime": "12:20:00",
-          "day": "TUESDAY"
-        }
-      ],
-      "labSectionId": 191365,
-      "labCourseCode": "MAT120L",
-      "labFaculties": "TBA",
-      "labName": "MATHEMATICS II: INTEGRAL CALCULUS & DIFFERENTIAL EQUATIONS LAB",
-      "labRoomName": "10E-26L",
-      "preRegLabSchedule": "TUESDAY(11:00 AM-12:20 PM-10E-26L)",
-      "preRegSchedule": "MONDAY(11:00 AM-12:20 PM-12A-10C)\nWEDNESDAY(11:00 AM-12:20 PM-12A-10C)"
     },
     {
       "academicDegree": "UNDERGRADUATE",
@@ -102890,59 +102784,6 @@
     },
     {
       "academicDegree": "UNDERGRADUATE",
-      "capacity": 35,
-      "consumedSeat": 35,
-      "courseCode": "EEE101",
-      "courseCredit": 3,
-      "courseId": 1672,
-      "courseType": "THEORY",
-      "faculties": "BEL",
-      "parentSectionId": null,
-      "roomName": "08A-03C",
-      "roomNumber": "08A-03C",
-      "sectionId": 190857,
-      "sectionName": "01",
-      "sectionSchedule": {
-        "classPairId": 3,
-        "classSlotId": 13091,
-        "midExamDate": "2026-11-26",
-        "classEndDate": "2027-01-04",
-        "finalExamDate": "2027-01-12",
-        "midExamDetail": "Thursday, November 26, 2026 8:30 AM - 10:30 AM",
-        "classSchedules": [
-          {
-            "day": "MONDAY",
-            "endTime": "10:50:00",
-            "startTime": "09:30:00"
-          },
-          {
-            "day": "WEDNESDAY",
-            "endTime": "10:50:00",
-            "startTime": "09:30:00"
-          }
-        ],
-        "classStartDate": "2026-10-03",
-        "midExamEndTime": "10:30:00",
-        "finalExamDetail": "Tuesday, January 12, 2027 8:30 AM - 10:30 AM",
-        "finalExamEndTime": "10:30:00",
-        "midExamStartTime": "08:30:00",
-        "finalExamStartTime": "08:30:00"
-      },
-      "sectionType": "OTHER",
-      "semesterSessionId": 20263,
-      "courseName": "ELECTRICAL CIRCUITS I",
-      "prerequisiteCourses": "(PHY111 AND MAT110) OR (MAT105 AND PHY110)",
-      "labSchedules": null,
-      "labSectionId": null,
-      "labCourseCode": null,
-      "labFaculties": null,
-      "labName": null,
-      "labRoomName": null,
-      "preRegLabSchedule": null,
-      "preRegSchedule": "MONDAY(9:30 AM-10:50 AM-08A-03C)\nWEDNESDAY(9:30 AM-10:50 AM-08A-03C)"
-    },
-    {
-      "academicDegree": "UNDERGRADUATE",
       "capacity": 25,
       "consumedSeat": 19,
       "courseCode": "ACT431",
@@ -103317,65 +103158,6 @@
       "labRoomName": null,
       "preRegLabSchedule": null,
       "preRegSchedule": "SATURDAY(11:00 AM-12:20 PM-12A-12C)\nTHURSDAY(11:00 AM-12:20 PM-12A-12C)"
-    },
-    {
-      "academicDegree": "UNDERGRADUATE",
-      "capacity": 38,
-      "consumedSeat": 17,
-      "courseCode": "CSE360",
-      "courseCredit": 3,
-      "courseId": 424,
-      "courseType": "THEORY",
-      "faculties": "ASA",
-      "parentSectionId": null,
-      "roomName": "09C-16T",
-      "roomNumber": "09C-16T",
-      "sectionId": 189740,
-      "sectionName": "01",
-      "sectionSchedule": {
-        "classPairId": null,
-        "classSlotId": null,
-        "midExamDate": "2026-11-23",
-        "classEndDate": "2027-01-04",
-        "finalExamDate": "2027-01-09",
-        "midExamDetail": "Nov 23, 2026 4:30 PM - 6:30 PM",
-        "classSchedules": [
-          {
-            "day": "MONDAY",
-            "endTime": "16:50:00",
-            "startTime": "15:30:00"
-          },
-          {
-            "day": "WEDNESDAY",
-            "endTime": "16:50:00",
-            "startTime": "15:30:00"
-          }
-        ],
-        "classStartDate": "2026-10-03",
-        "midExamEndTime": "18:30:00",
-        "finalExamDetail": "Jan 9, 2027 4:30 PM - 6:30 PM",
-        "finalExamEndTime": "18:30:00",
-        "midExamStartTime": "16:30:00",
-        "finalExamStartTime": "16:30:00"
-      },
-      "sectionType": "OTHER",
-      "semesterSessionId": 20263,
-      "courseName": "COMPUTER INTERFACING",
-      "prerequisiteCourses": "(CSE341)",
-      "labSchedules": [
-        {
-          "startTime": "11:00:00",
-          "endTime": "13:50:00",
-          "day": "TUESDAY"
-        }
-      ],
-      "labSectionId": 189741,
-      "labCourseCode": "CSE360L",
-      "labFaculties": "TBA",
-      "labName": "COMPUTER INTERFACING LAB",
-      "labRoomName": "12B-19L",
-      "preRegLabSchedule": "TUESDAY(11:00 AM-1:50 PM-12B-19L)",
-      "preRegSchedule": "MONDAY(3:30 PM-4:50 PM-09C-16T)\nWEDNESDAY(3:30 PM-4:50 PM-09C-16T)"
     },
     {
       "academicDegree": "UNDERGRADUATE",
@@ -103760,59 +103542,6 @@
       "labRoomName": "AS2-12L",
       "preRegLabSchedule": "SATURDAY(8:00 AM-10:50 AM-AS2-12L)",
       "preRegSchedule": "SUNDAY(2:00 PM-3:20 PM-09D-17C)\nTUESDAY(2:00 PM-3:20 PM-09D-17C)"
-    },
-    {
-      "academicDegree": "UNDERGRADUATE",
-      "capacity": 40,
-      "consumedSeat": 39,
-      "courseCode": "ENG220",
-      "courseCredit": 3,
-      "courseId": 2103,
-      "courseType": "THEORY",
-      "faculties": "ANMN",
-      "parentSectionId": null,
-      "roomName": "09C-15C",
-      "roomNumber": "09C-15C",
-      "sectionId": 190700,
-      "sectionName": "02",
-      "sectionSchedule": {
-        "classPairId": 3,
-        "classSlotId": 13093,
-        "midExamDate": "2026-11-26",
-        "classEndDate": "2027-01-04",
-        "finalExamDate": "2027-01-12",
-        "midExamDetail": "Thursday, November 26, 2026 11:00 AM - 1:00 PM",
-        "classSchedules": [
-          {
-            "day": "MONDAY",
-            "endTime": "13:50:00",
-            "startTime": "12:30:00"
-          },
-          {
-            "day": "WEDNESDAY",
-            "endTime": "13:50:00",
-            "startTime": "12:30:00"
-          }
-        ],
-        "classStartDate": "2026-10-03",
-        "midExamEndTime": "13:00:00",
-        "finalExamDetail": "Tuesday, January 12, 2027 11:00 AM - 1:00 PM",
-        "finalExamEndTime": "13:00:00",
-        "midExamStartTime": "11:00:00",
-        "finalExamStartTime": "11:00:00"
-      },
-      "sectionType": "OTHER",
-      "semesterSessionId": 20263,
-      "courseName": "CREATIVE WRITING",
-      "prerequisiteCourses": "(ENG201)",
-      "labSchedules": null,
-      "labSectionId": null,
-      "labCourseCode": null,
-      "labFaculties": null,
-      "labName": null,
-      "labRoomName": null,
-      "preRegLabSchedule": null,
-      "preRegSchedule": "MONDAY(12:30 PM-1:50 PM-09C-15C)\nWEDNESDAY(12:30 PM-1:50 PM-09C-15C)"
     },
     {
       "academicDegree": "UNDERGRADUATE",
@@ -105527,65 +105256,6 @@
     },
     {
       "academicDegree": "UNDERGRADUATE",
-      "capacity": 38,
-      "consumedSeat": 14,
-      "courseCode": "CSE463",
-      "courseCredit": 3,
-      "courseId": 2163,
-      "courseType": "THEORY",
-      "faculties": "ASA",
-      "parentSectionId": null,
-      "roomName": "10B-18C",
-      "roomNumber": "10B-18C",
-      "sectionId": 190042,
-      "sectionName": "01",
-      "sectionSchedule": {
-        "classPairId": null,
-        "classSlotId": null,
-        "midExamDate": "2026-11-26",
-        "classEndDate": "2027-01-04",
-        "finalExamDate": "2027-01-12",
-        "midExamDetail": "Nov 26, 2026 4:30 PM - 6:30 PM",
-        "classSchedules": [
-          {
-            "day": "SUNDAY",
-            "endTime": "16:50:00",
-            "startTime": "15:30:00"
-          },
-          {
-            "day": "TUESDAY",
-            "endTime": "16:50:00",
-            "startTime": "15:30:00"
-          }
-        ],
-        "classStartDate": "2026-10-03",
-        "midExamEndTime": "18:30:00",
-        "finalExamDetail": "Jan 12, 2027 4:30 PM - 6:30 PM",
-        "finalExamEndTime": "18:30:00",
-        "midExamStartTime": "16:30:00",
-        "finalExamStartTime": "16:30:00"
-      },
-      "sectionType": "OTHER",
-      "semesterSessionId": 20263,
-      "courseName": "COMPUTER VISION: FUNDAMENTALS AND APPLICATIONS",
-      "prerequisiteCourses": null,
-      "labSchedules": [
-        {
-          "startTime": "14:00:00",
-          "endTime": "16:50:00",
-          "day": "MONDAY"
-        }
-      ],
-      "labSectionId": 190043,
-      "labCourseCode": "CSE463L",
-      "labFaculties": "TBA",
-      "labName": "COMPUTER VISION: FUNDAMENTALS AND APPLICATIONS LAB",
-      "labRoomName": "09F-27L",
-      "preRegLabSchedule": "MONDAY(2:00 PM-4:50 PM-09F-27L)",
-      "preRegSchedule": "SUNDAY(3:30 PM-4:50 PM-10B-18C)\nTUESDAY(3:30 PM-4:50 PM-10B-18C)"
-    },
-    {
-      "academicDegree": "UNDERGRADUATE",
       "capacity": 30,
       "consumedSeat": 34,
       "courseCode": "PSY101",
@@ -106926,6 +106596,65 @@
     {
       "academicDegree": "UNDERGRADUATE",
       "capacity": 40,
+      "consumedSeat": 39,
+      "courseCode": "MAT120",
+      "courseCredit": 3,
+      "courseId": 865,
+      "courseType": "THEORY",
+      "faculties": "MFA",
+      "parentSectionId": null,
+      "roomName": "12A-10C",
+      "roomNumber": "12A-10C",
+      "sectionId": 191364,
+      "sectionName": "07",
+      "sectionSchedule": {
+        "classPairId": null,
+        "classSlotId": null,
+        "midExamDate": "2026-11-28",
+        "classEndDate": "2027-01-04",
+        "finalExamDate": "2027-01-13",
+        "midExamDetail": "Nov 28, 2026 2:00 PM - 4:00 PM",
+        "classSchedules": [
+          {
+            "day": "MONDAY",
+            "endTime": "12:20:00",
+            "startTime": "11:00:00"
+          },
+          {
+            "day": "WEDNESDAY",
+            "endTime": "12:20:00",
+            "startTime": "11:00:00"
+          }
+        ],
+        "classStartDate": "2026-10-03",
+        "midExamEndTime": "16:00:00",
+        "finalExamDetail": "Jan 13, 2027 2:00 PM - 4:00 PM",
+        "finalExamEndTime": "16:00:00",
+        "midExamStartTime": "14:00:00",
+        "finalExamStartTime": "14:00:00"
+      },
+      "sectionType": "OTHER",
+      "semesterSessionId": 20263,
+      "courseName": "MATHEMATICS II: INTEGRAL CALCULUS & DIFFERENTIAL EQUATIONS",
+      "prerequisiteCourses": "(MAT110)",
+      "labSchedules": [
+        {
+          "startTime": "11:00:00",
+          "endTime": "12:20:00",
+          "day": "TUESDAY"
+        }
+      ],
+      "labSectionId": 191365,
+      "labCourseCode": "MAT120L",
+      "labFaculties": "TBA",
+      "labName": "MATHEMATICS II: INTEGRAL CALCULUS & DIFFERENTIAL EQUATIONS LAB",
+      "labRoomName": "10E-26L",
+      "preRegLabSchedule": "TUESDAY(11:00 AM-12:20 PM-10E-26L)",
+      "preRegSchedule": "MONDAY(11:00 AM-12:20 PM-12A-10C)\nWEDNESDAY(11:00 AM-12:20 PM-12A-10C)"
+    },
+    {
+      "academicDegree": "UNDERGRADUATE",
+      "capacity": 40,
       "consumedSeat": 1,
       "courseCode": "APE400",
       "courseCredit": 3,
@@ -107071,6 +106800,59 @@
       "labRoomName": null,
       "preRegLabSchedule": null,
       "preRegSchedule": "THURSDAY(11:00 AM-1:50 PM-11H-46L)"
+    },
+    {
+      "academicDegree": "UNDERGRADUATE",
+      "capacity": 38,
+      "consumedSeat": 38,
+      "courseCode": "CSE470",
+      "courseCredit": 3,
+      "courseId": 594,
+      "courseType": "THEORY",
+      "faculties": "NAFR",
+      "parentSectionId": null,
+      "roomName": "09A-01C",
+      "roomNumber": "09A-01C",
+      "sectionId": 190053,
+      "sectionName": "08",
+      "sectionSchedule": {
+        "classPairId": null,
+        "classSlotId": null,
+        "midExamDate": "2026-11-25",
+        "classEndDate": "2027-01-04",
+        "finalExamDate": "2027-01-11",
+        "midExamDetail": "Nov 25, 2026 4:30 PM - 6:30 PM",
+        "classSchedules": [
+          {
+            "day": "MONDAY",
+            "endTime": "10:50:00",
+            "startTime": "09:30:00"
+          },
+          {
+            "day": "WEDNESDAY",
+            "endTime": "10:50:00",
+            "startTime": "09:30:00"
+          }
+        ],
+        "classStartDate": "2026-10-03",
+        "midExamEndTime": "18:30:00",
+        "finalExamDetail": "Jan 11, 2027 4:30 PM - 6:30 PM",
+        "finalExamEndTime": "18:30:00",
+        "midExamStartTime": "16:30:00",
+        "finalExamStartTime": "16:30:00"
+      },
+      "sectionType": "OTHER",
+      "semesterSessionId": 20263,
+      "courseName": "SOFTWARE ENGINEERING",
+      "prerequisiteCourses": "(CSE370)",
+      "labSchedules": null,
+      "labSectionId": null,
+      "labCourseCode": null,
+      "labFaculties": null,
+      "labName": null,
+      "labRoomName": null,
+      "preRegLabSchedule": null,
+      "preRegSchedule": "MONDAY(9:30 AM-10:50 AM-09A-01C)\nWEDNESDAY(9:30 AM-10:50 AM-09A-01C)"
     },
     {
       "academicDegree": "UNDERGRADUATE",
@@ -107348,6 +107130,112 @@
     {
       "academicDegree": "UNDERGRADUATE",
       "capacity": 40,
+      "consumedSeat": 39,
+      "courseCode": "ENG220",
+      "courseCredit": 3,
+      "courseId": 2103,
+      "courseType": "THEORY",
+      "faculties": "ANMN",
+      "parentSectionId": null,
+      "roomName": "09C-15C",
+      "roomNumber": "09C-15C",
+      "sectionId": 190700,
+      "sectionName": "02",
+      "sectionSchedule": {
+        "classPairId": 3,
+        "classSlotId": 13093,
+        "midExamDate": "2026-11-26",
+        "classEndDate": "2027-01-04",
+        "finalExamDate": "2027-01-12",
+        "midExamDetail": "Thursday, November 26, 2026 11:00 AM - 1:00 PM",
+        "classSchedules": [
+          {
+            "day": "MONDAY",
+            "endTime": "13:50:00",
+            "startTime": "12:30:00"
+          },
+          {
+            "day": "WEDNESDAY",
+            "endTime": "13:50:00",
+            "startTime": "12:30:00"
+          }
+        ],
+        "classStartDate": "2026-10-03",
+        "midExamEndTime": "13:00:00",
+        "finalExamDetail": "Tuesday, January 12, 2027 11:00 AM - 1:00 PM",
+        "finalExamEndTime": "13:00:00",
+        "midExamStartTime": "11:00:00",
+        "finalExamStartTime": "11:00:00"
+      },
+      "sectionType": "OTHER",
+      "semesterSessionId": 20263,
+      "courseName": "CREATIVE WRITING",
+      "prerequisiteCourses": "(ENG201)",
+      "labSchedules": null,
+      "labSectionId": null,
+      "labCourseCode": null,
+      "labFaculties": null,
+      "labName": null,
+      "labRoomName": null,
+      "preRegLabSchedule": null,
+      "preRegSchedule": "MONDAY(12:30 PM-1:50 PM-09C-15C)\nWEDNESDAY(12:30 PM-1:50 PM-09C-15C)"
+    },
+    {
+      "academicDegree": "UNDERGRADUATE",
+      "capacity": 35,
+      "consumedSeat": 35,
+      "courseCode": "EEE101",
+      "courseCredit": 3,
+      "courseId": 1672,
+      "courseType": "THEORY",
+      "faculties": "BEL",
+      "parentSectionId": null,
+      "roomName": "08A-03C",
+      "roomNumber": "08A-03C",
+      "sectionId": 190857,
+      "sectionName": "01",
+      "sectionSchedule": {
+        "classPairId": 3,
+        "classSlotId": 13091,
+        "midExamDate": "2026-11-26",
+        "classEndDate": "2027-01-04",
+        "finalExamDate": "2027-01-12",
+        "midExamDetail": "Thursday, November 26, 2026 8:30 AM - 10:30 AM",
+        "classSchedules": [
+          {
+            "day": "MONDAY",
+            "endTime": "10:50:00",
+            "startTime": "09:30:00"
+          },
+          {
+            "day": "WEDNESDAY",
+            "endTime": "10:50:00",
+            "startTime": "09:30:00"
+          }
+        ],
+        "classStartDate": "2026-10-03",
+        "midExamEndTime": "10:30:00",
+        "finalExamDetail": "Tuesday, January 12, 2027 8:30 AM - 10:30 AM",
+        "finalExamEndTime": "10:30:00",
+        "midExamStartTime": "08:30:00",
+        "finalExamStartTime": "08:30:00"
+      },
+      "sectionType": "OTHER",
+      "semesterSessionId": 20263,
+      "courseName": "ELECTRICAL CIRCUITS I",
+      "prerequisiteCourses": "(PHY111 AND MAT110) OR (MAT105 AND PHY110)",
+      "labSchedules": null,
+      "labSectionId": null,
+      "labCourseCode": null,
+      "labFaculties": null,
+      "labName": null,
+      "labRoomName": null,
+      "preRegLabSchedule": null,
+      "preRegSchedule": "MONDAY(9:30 AM-10:50 AM-08A-03C)\nWEDNESDAY(9:30 AM-10:50 AM-08A-03C)"
+    },
+    {
+      "academicDegree": "UNDERGRADUATE",
+      "capacity": 40,
       "consumedSeat": 33,
       "courseCode": "PHY203",
       "courseCredit": 1.5,
@@ -107392,6 +107280,118 @@
       "labRoomName": null,
       "preRegLabSchedule": null,
       "preRegSchedule": "THURSDAY(11:00 AM-1:50 PM-12H-34L)"
+    },
+    {
+      "academicDegree": "UNDERGRADUATE",
+      "capacity": 35,
+      "consumedSeat": 30,
+      "courseCode": "EEE309",
+      "courseCredit": 3,
+      "courseId": 1913,
+      "courseType": "THEORY",
+      "faculties": "ASHQ",
+      "parentSectionId": null,
+      "roomName": "AN1-08C",
+      "roomNumber": "AN1-08C",
+      "sectionId": 191008,
+      "sectionName": "02",
+      "sectionSchedule": {
+        "classPairId": 3,
+        "classSlotId": 13091,
+        "midExamDate": "2026-11-26",
+        "classEndDate": "2027-01-04",
+        "finalExamDate": "2027-01-12",
+        "midExamDetail": "Thursday, November 26, 2026 8:30 AM - 10:30 AM",
+        "classSchedules": [
+          {
+            "day": "MONDAY",
+            "endTime": "10:50:00",
+            "startTime": "09:30:00"
+          },
+          {
+            "day": "WEDNESDAY",
+            "endTime": "10:50:00",
+            "startTime": "09:30:00"
+          }
+        ],
+        "classStartDate": "2026-10-03",
+        "midExamEndTime": "10:30:00",
+        "finalExamDetail": "Tuesday, January 12, 2027 8:30 AM - 10:30 AM",
+        "finalExamEndTime": "10:30:00",
+        "midExamStartTime": "08:30:00",
+        "finalExamStartTime": "08:30:00"
+      },
+      "sectionType": "OTHER",
+      "semesterSessionId": 20263,
+      "courseName": "SEMICONDUCTOR DEVICE PHYSICS",
+      "prerequisiteCourses": "(EEE205 AND EEE205L) OR (APE205 AND EEE205L)",
+      "labSchedules": null,
+      "labSectionId": null,
+      "labCourseCode": null,
+      "labFaculties": null,
+      "labName": null,
+      "labRoomName": null,
+      "preRegLabSchedule": null,
+      "preRegSchedule": "MONDAY(9:30 AM-10:50 AM-AN1-08C)\nWEDNESDAY(9:30 AM-10:50 AM-AN1-08C)"
+    },
+    {
+      "academicDegree": "UNDERGRADUATE",
+      "capacity": 38,
+      "consumedSeat": 14,
+      "courseCode": "CSE463",
+      "courseCredit": 3,
+      "courseId": 2163,
+      "courseType": "THEORY",
+      "faculties": "ASA",
+      "parentSectionId": null,
+      "roomName": "10B-18C",
+      "roomNumber": "10B-18C",
+      "sectionId": 190042,
+      "sectionName": "01",
+      "sectionSchedule": {
+        "classPairId": null,
+        "classSlotId": null,
+        "midExamDate": "2026-11-26",
+        "classEndDate": "2027-01-04",
+        "finalExamDate": "2027-01-12",
+        "midExamDetail": "Nov 26, 2026 4:30 PM - 6:30 PM",
+        "classSchedules": [
+          {
+            "day": "SUNDAY",
+            "endTime": "16:50:00",
+            "startTime": "15:30:00"
+          },
+          {
+            "day": "TUESDAY",
+            "endTime": "16:50:00",
+            "startTime": "15:30:00"
+          }
+        ],
+        "classStartDate": "2026-10-03",
+        "midExamEndTime": "18:30:00",
+        "finalExamDetail": "Jan 12, 2027 4:30 PM - 6:30 PM",
+        "finalExamEndTime": "18:30:00",
+        "midExamStartTime": "16:30:00",
+        "finalExamStartTime": "16:30:00"
+      },
+      "sectionType": "OTHER",
+      "semesterSessionId": 20263,
+      "courseName": "COMPUTER VISION: FUNDAMENTALS AND APPLICATIONS",
+      "prerequisiteCourses": null,
+      "labSchedules": [
+        {
+          "startTime": "14:00:00",
+          "endTime": "16:50:00",
+          "day": "MONDAY"
+        }
+      ],
+      "labSectionId": 190043,
+      "labCourseCode": "CSE463L",
+      "labFaculties": "TBA",
+      "labName": "COMPUTER VISION: FUNDAMENTALS AND APPLICATIONS LAB",
+      "labRoomName": "09F-27L",
+      "preRegLabSchedule": "MONDAY(2:00 PM-4:50 PM-09F-27L)",
+      "preRegSchedule": "SUNDAY(3:30 PM-4:50 PM-10B-18C)\nTUESDAY(3:30 PM-4:50 PM-10B-18C)"
     },
     {
       "academicDegree": "UNDERGRADUATE",
@@ -110244,7 +110244,7 @@
       "courseCredit": 3,
       "courseId": 1672,
       "courseType": "THEORY",
-      "faculties": "SMC",
+      "faculties": "NHD",
       "parentSectionId": null,
       "roomName": "08A-01C",
       "roomNumber": "08A-01C",

@@ -5,7 +5,7 @@
     "midExamEndDate": "2026-11-29",
     "finalExamStartDate": "2026-12-28",
     "finalExamEndDate": "2027-01-15",
-    "lastUpdated": "2026-12-08T17:45:47.288258+00:00",
+    "lastUpdated": "2026-12-09T20:04:11.139031+00:00",
     "semester": "Fall2026",
     "sources": {
       "midterm": {
@@ -178,6 +178,20 @@
       "midExamSource": "pdf",
       "finalExamDate": "2027-01-14",
       "finalExamTime": "08:30:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "CSE360",
+      "sectionName": "01",
+      "sectionId": 189740,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-23",
+      "midExamTime": "14:30-16:00",
+      "midExamRoom": "07H-28C",
+      "midExamSource": "pdf",
+      "finalExamDate": "2027-01-09",
+      "finalExamTime": "16:30:00",
       "finalExamRoom": null,
       "finalExamSource": "cdn"
     },
@@ -23352,20 +23366,6 @@
       "finalExamSource": "cdn"
     },
     {
-      "courseCode": "EEE309",
-      "sectionName": "02",
-      "sectionId": 191008,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-26",
-      "midExamTime": "08:30-10:00",
-      "midExamRoom": "AN1-08C",
-      "midExamSource": "pdf",
-      "finalExamDate": "2027-01-12",
-      "finalExamTime": "08:30:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
       "courseCode": "MIS449",
       "sectionName": "03",
       "sectionId": 190624,
@@ -23499,20 +23499,6 @@
       "midExamDate": "2026-11-25",
       "midExamTime": "14:30-16:00",
       "midExamRoom": "10F-31C",
-      "midExamSource": "pdf",
-      "finalExamDate": "2027-01-11",
-      "finalExamTime": "16:30:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
-      "courseCode": "CSE470",
-      "sectionName": "08",
-      "sectionId": 190053,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-25",
-      "midExamTime": "14:30-16:00",
-      "midExamRoom": "10B-18C",
       "midExamSource": "pdf",
       "finalExamDate": "2027-01-11",
       "finalExamTime": "16:30:00",
@@ -23656,20 +23642,6 @@
       "midExamSource": "pdf",
       "finalExamDate": "2027-01-08",
       "finalExamTime": "08:30:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
-      "courseCode": "MAT120",
-      "sectionName": "07",
-      "sectionId": 191364,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-28",
-      "midExamTime": "12:30-14:00",
-      "midExamRoom": "07A-08C",
-      "midExamSource": "pdf",
-      "finalExamDate": "2027-01-13",
-      "finalExamTime": "14:00:00",
       "finalExamRoom": null,
       "finalExamSource": "cdn"
     },
@@ -23926,20 +23898,6 @@
       "finalExamSource": "cdn"
     },
     {
-      "courseCode": "EEE101",
-      "sectionName": "01",
-      "sectionId": 190857,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-26",
-      "midExamTime": "08:30-10:00",
-      "midExamRoom": "08A-03C",
-      "midExamSource": "pdf",
-      "finalExamDate": "2027-01-12",
-      "finalExamTime": "08:30:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
       "courseCode": "ACT431",
       "sectionName": "01",
       "sectionId": 190298,
@@ -24038,20 +23996,6 @@
       "finalExamSource": "cdn"
     },
     {
-      "courseCode": "CSE360",
-      "sectionName": "01",
-      "sectionId": 189740,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-23",
-      "midExamTime": "14:30-16:00",
-      "midExamRoom": "07H-28C",
-      "midExamSource": "pdf",
-      "finalExamDate": "2027-01-09",
-      "finalExamTime": "16:30:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
       "courseCode": "ECE341",
       "sectionName": "02",
       "sectionId": 191236,
@@ -24132,20 +24076,6 @@
       "midExamSource": "pdf",
       "finalExamDate": "2027-01-09",
       "finalExamTime": "16:30:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
-      "courseCode": "ENG220",
-      "sectionName": "02",
-      "sectionId": 190700,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-26",
-      "midExamTime": "10:30-12:00",
-      "midExamRoom": "09C-15C",
-      "midExamSource": "pdf",
-      "finalExamDate": "2027-01-12",
-      "finalExamTime": "11:00:00",
       "finalExamRoom": null,
       "finalExamSource": "cdn"
     },
@@ -24556,20 +24486,6 @@
       "finalExamSource": "cdn"
     },
     {
-      "courseCode": "CSE463",
-      "sectionName": "01",
-      "sectionId": 190042,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-26",
-      "midExamTime": "14:30-16:00",
-      "midExamRoom": "10B-18C",
-      "midExamSource": "pdf",
-      "finalExamDate": "2027-01-12",
-      "finalExamTime": "16:30:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
       "courseCode": "PSY101",
       "sectionName": "07",
       "sectionId": 190560,
@@ -24864,6 +24780,20 @@
       "finalExamSource": "cdn"
     },
     {
+      "courseCode": "MAT120",
+      "sectionName": "07",
+      "sectionId": 191364,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-28",
+      "midExamTime": "12:30-14:00",
+      "midExamRoom": "07A-08C",
+      "midExamSource": "pdf",
+      "finalExamDate": "2027-01-13",
+      "finalExamTime": "14:00:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
       "courseCode": "PHY111",
       "sectionName": "10",
       "sectionId": 191445,
@@ -24874,6 +24804,20 @@
       "midExamSource": "pdf",
       "finalExamDate": "2027-01-11",
       "finalExamTime": "08:30:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "CSE470",
+      "sectionName": "08",
+      "sectionId": 190053,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-25",
+      "midExamTime": "14:30-16:00",
+      "midExamRoom": "10B-18C",
+      "midExamSource": "pdf",
+      "finalExamDate": "2027-01-11",
+      "finalExamTime": "16:30:00",
       "finalExamRoom": null,
       "finalExamSource": "cdn"
     },
@@ -24916,6 +24860,62 @@
       "midExamSource": "cdn",
       "finalExamDate": "2027-01-11",
       "finalExamTime": "14:00:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "ENG220",
+      "sectionName": "02",
+      "sectionId": 190700,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-26",
+      "midExamTime": "10:30-12:00",
+      "midExamRoom": "09C-15C",
+      "midExamSource": "pdf",
+      "finalExamDate": "2027-01-12",
+      "finalExamTime": "11:00:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "EEE101",
+      "sectionName": "01",
+      "sectionId": 190857,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-26",
+      "midExamTime": "08:30-10:00",
+      "midExamRoom": "08A-03C",
+      "midExamSource": "pdf",
+      "finalExamDate": "2027-01-12",
+      "finalExamTime": "08:30:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "EEE309",
+      "sectionName": "02",
+      "sectionId": 191008,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-26",
+      "midExamTime": "08:30-10:00",
+      "midExamRoom": "AN1-08C",
+      "midExamSource": "pdf",
+      "finalExamDate": "2027-01-12",
+      "finalExamTime": "08:30:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "CSE463",
+      "sectionName": "01",
+      "sectionId": 190042,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-26",
+      "midExamTime": "14:30-16:00",
+      "midExamRoom": "10B-18C",
+      "midExamSource": "pdf",
+      "finalExamDate": "2027-01-12",
+      "finalExamTime": "16:30:00",
       "finalExamRoom": null,
       "finalExamSource": "cdn"
     },
