@@ -5,7 +5,7 @@
     "midExamEndDate": "2026-11-29",
     "finalExamStartDate": "2026-12-28",
     "finalExamEndDate": "2027-01-15",
-    "lastUpdated": "2026-12-09T20:04:11.139031+00:00",
+    "lastUpdated": "2026-12-10T22:03:08.690793+00:00",
     "semester": "Fall2026",
     "sources": {
       "midterm": {
@@ -387,6 +387,20 @@
       "midExamRoom": "AN1-05C",
       "midExamSource": "pdf",
       "finalExamDate": "2027-01-09",
+      "finalExamTime": "11:00:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "EEE103",
+      "sectionName": "03",
+      "sectionId": 190869,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-29",
+      "midExamTime": "10:30-12:00",
+      "midExamRoom": "11F-39L",
+      "midExamSource": "pdf",
+      "finalExamDate": "2027-01-14",
       "finalExamTime": "11:00:00",
       "finalExamRoom": null,
       "finalExamSource": "cdn"
@@ -24580,20 +24594,6 @@
       "midExamSource": "cdn",
       "finalExamDate": "2027-01-07",
       "finalExamTime": "08:30:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
-      "courseCode": "EEE103",
-      "sectionName": "03",
-      "sectionId": 190869,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-29",
-      "midExamTime": "10:30-12:00",
-      "midExamRoom": "11F-39L",
-      "midExamSource": "pdf",
-      "finalExamDate": "2027-01-14",
-      "finalExamTime": "11:00:00",
       "finalExamRoom": null,
       "finalExamSource": "cdn"
     },

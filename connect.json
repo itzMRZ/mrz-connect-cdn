@@ -10,8 +10,8 @@
     "midExamEndDate": "2026-11-29",
     "finalExamStartDate": "2026-12-28",
     "finalExamEndDate": "2027-01-15",
-    "lastUpdated": "2026-12-09T20:04:09.872683+00:00",
-    "version": "2.156.0"
+    "lastUpdated": "2026-12-10T22:03:07.621901+00:00",
+    "version": "2.157.0"
   },
   "sections": [
     {
@@ -1715,6 +1715,65 @@
       "labRoomName": null,
       "preRegLabSchedule": null,
       "preRegSchedule": "SUNDAY(11:00 AM-12:20 PM-AN1-05C)\nTUESDAY(11:00 AM-12:20 PM-AN1-05C)"
+    },
+    {
+      "academicDegree": "UNDERGRADUATE",
+      "capacity": 35,
+      "consumedSeat": 29,
+      "courseCode": "EEE103",
+      "courseCredit": 3,
+      "courseId": 1890,
+      "courseType": "THEORY",
+      "faculties": "ASYD",
+      "parentSectionId": null,
+      "roomName": "11F-39L",
+      "roomNumber": "11F-39L",
+      "sectionId": 190869,
+      "sectionName": "03",
+      "sectionSchedule": {
+        "classPairId": 1,
+        "classSlotId": 13093,
+        "midExamDate": "2026-11-29",
+        "classEndDate": "2027-01-04",
+        "finalExamDate": "2027-01-14",
+        "midExamDetail": "Sunday, November 29, 2026 11:00 AM - 1:00 PM",
+        "classSchedules": [
+          {
+            "day": "SATURDAY",
+            "endTime": "13:50:00",
+            "startTime": "12:30:00"
+          },
+          {
+            "day": "THURSDAY",
+            "endTime": "13:50:00",
+            "startTime": "12:30:00"
+          }
+        ],
+        "classStartDate": "2026-10-03",
+        "midExamEndTime": "13:00:00",
+        "finalExamDetail": "Thursday, January 14, 2027 11:00 AM - 1:00 PM",
+        "finalExamEndTime": "13:00:00",
+        "midExamStartTime": "11:00:00",
+        "finalExamStartTime": "11:00:00"
+      },
+      "sectionType": "OTHER",
+      "semesterSessionId": 20263,
+      "courseName": "COMPUTER PROGRAMMING",
+      "prerequisiteCourses": null,
+      "labSchedules": [
+        {
+          "startTime": "14:00:00",
+          "endTime": "16:50:00",
+          "day": "SATURDAY"
+        }
+      ],
+      "labSectionId": 190870,
+      "labCourseCode": "EEE103L",
+      "labFaculties": "SMC",
+      "labName": "COMPUTER PROGRAMMING LABORATORY",
+      "labRoomName": "11F-39L",
+      "preRegLabSchedule": "SATURDAY(2:00 PM-4:50 PM-11F-39L)",
+      "preRegSchedule": "SATURDAY(12:30 PM-1:50 PM-11F-39L)\nTHURSDAY(12:30 PM-1:50 PM-11F-39L)"
     },
     {
       "academicDegree": "UNDERGRADUATE",
@@ -13157,28 +13216,28 @@
       "sectionSchedule": {
         "classPairId": null,
         "classSlotId": null,
-        "finalExamDate": "2027-01-08",
-        "finalExamStartTime": "11:00:00",
-        "finalExamEndTime": "13:00:00",
         "midExamDate": "2026-11-22",
-        "midExamStartTime": "11:00:00",
-        "midExamEndTime": "13:00:00",
-        "finalExamDetail": "Jan 8, 2027 11:00 AM - 1:00 PM",
-        "midExamDetail": "Nov 22, 2026 11:00 AM - 1:00 PM",
-        "classStartDate": "2026-10-03",
         "classEndDate": "2027-01-04",
+        "finalExamDate": "2027-01-08",
+        "midExamDetail": "Nov 22, 2026 11:00 AM - 1:00 PM",
         "classSchedules": [
           {
-            "startTime": "12:30:00",
+            "day": "SATURDAY",
             "endTime": "13:50:00",
-            "day": "SATURDAY"
+            "startTime": "12:30:00"
           },
           {
-            "startTime": "12:30:00",
+            "day": "THURSDAY",
             "endTime": "13:50:00",
-            "day": "THURSDAY"
+            "startTime": "12:30:00"
           }
-        ]
+        ],
+        "classStartDate": "2026-10-03",
+        "midExamEndTime": "13:00:00",
+        "finalExamDetail": "Jan 8, 2027 11:00 AM - 1:00 PM",
+        "finalExamEndTime": "13:00:00",
+        "midExamStartTime": "11:00:00",
+        "finalExamStartTime": "11:00:00"
       },
       "sectionType": "OTHER",
       "semesterSessionId": 20263,
@@ -16334,7 +16393,7 @@
       "courseCredit": 3,
       "courseId": 1511,
       "courseType": "THEORY",
-      "faculties": "RNY",
+      "faculties": "AMRL",
       "parentSectionId": null,
       "roomName": "10B-12C",
       "roomNumber": "10B-12C",
@@ -31204,28 +31263,28 @@
       "sectionSchedule": {
         "classPairId": null,
         "classSlotId": null,
-        "finalExamDate": "2027-01-08",
-        "finalExamStartTime": "11:00:00",
-        "finalExamEndTime": "13:00:00",
         "midExamDate": "2026-11-22",
-        "midExamStartTime": "11:00:00",
-        "midExamEndTime": "13:00:00",
-        "finalExamDetail": "Jan 8, 2027 11:00 AM - 1:00 PM",
-        "midExamDetail": "Nov 22, 2026 11:00 AM - 1:00 PM",
-        "classStartDate": "2026-10-03",
         "classEndDate": "2027-01-04",
+        "finalExamDate": "2027-01-08",
+        "midExamDetail": "Nov 22, 2026 11:00 AM - 1:00 PM",
         "classSchedules": [
           {
-            "startTime": "15:30:00",
+            "day": "SATURDAY",
             "endTime": "16:50:00",
-            "day": "SATURDAY"
+            "startTime": "15:30:00"
           },
           {
-            "startTime": "15:30:00",
+            "day": "THURSDAY",
             "endTime": "16:50:00",
-            "day": "THURSDAY"
+            "startTime": "15:30:00"
           }
-        ]
+        ],
+        "classStartDate": "2026-10-03",
+        "midExamEndTime": "13:00:00",
+        "finalExamDetail": "Jan 8, 2027 11:00 AM - 1:00 PM",
+        "finalExamEndTime": "13:00:00",
+        "midExamStartTime": "11:00:00",
+        "finalExamStartTime": "11:00:00"
       },
       "sectionType": "OTHER",
       "semesterSessionId": 20263,
@@ -67131,28 +67190,28 @@
       "sectionSchedule": {
         "classPairId": null,
         "classSlotId": null,
-        "finalExamDate": "2027-01-08",
-        "finalExamStartTime": "11:00:00",
-        "finalExamEndTime": "13:00:00",
         "midExamDate": "2026-11-22",
-        "midExamStartTime": "11:00:00",
-        "midExamEndTime": "13:00:00",
-        "finalExamDetail": "Jan 8, 2027 11:00 AM - 1:00 PM",
-        "midExamDetail": "Nov 22, 2026 11:00 AM - 1:00 PM",
-        "classStartDate": "2026-10-03",
         "classEndDate": "2027-01-04",
+        "finalExamDate": "2027-01-08",
+        "midExamDetail": "Nov 22, 2026 11:00 AM - 1:00 PM",
         "classSchedules": [
           {
-            "startTime": "09:30:00",
+            "day": "SATURDAY",
             "endTime": "10:50:00",
-            "day": "SATURDAY"
+            "startTime": "09:30:00"
           },
           {
-            "startTime": "09:30:00",
+            "day": "THURSDAY",
             "endTime": "10:50:00",
-            "day": "THURSDAY"
+            "startTime": "09:30:00"
           }
-        ]
+        ],
+        "classStartDate": "2026-10-03",
+        "midExamEndTime": "13:00:00",
+        "finalExamDetail": "Jan 8, 2027 11:00 AM - 1:00 PM",
+        "finalExamEndTime": "13:00:00",
+        "midExamStartTime": "11:00:00",
+        "finalExamStartTime": "11:00:00"
       },
       "sectionType": "OTHER",
       "semesterSessionId": 20263,
@@ -103215,7 +103274,7 @@
       "courseCredit": 3,
       "courseId": 1595,
       "courseType": "THEORY",
-      "faculties": "RNY",
+      "faculties": "AMRL",
       "parentSectionId": null,
       "roomName": "10B-12C",
       "roomNumber": "10B-12C",
@@ -104937,7 +104996,7 @@
       "courseCredit": 3,
       "courseId": 1511,
       "courseType": "THEORY",
-      "faculties": "RNY",
+      "faculties": "AMRL",
       "parentSectionId": null,
       "roomName": "10B-12C",
       "roomNumber": "10B-12C",
@@ -105726,65 +105785,6 @@
       "labRoomName": null,
       "preRegLabSchedule": null,
       "preRegSchedule": "SUNDAY(2:00 PM-3:20 PM-07B-14C)\nTUESDAY(2:00 PM-3:20 PM-07B-14C)"
-    },
-    {
-      "academicDegree": "UNDERGRADUATE",
-      "capacity": 35,
-      "consumedSeat": 29,
-      "courseCode": "EEE103",
-      "courseCredit": 3,
-      "courseId": 1890,
-      "courseType": "THEORY",
-      "faculties": "ASYD",
-      "parentSectionId": null,
-      "roomName": "11F-39L",
-      "roomNumber": "11F-39L",
-      "sectionId": 190869,
-      "sectionName": "03",
-      "sectionSchedule": {
-        "classPairId": 1,
-        "classSlotId": 13093,
-        "midExamDate": "2026-11-29",
-        "classEndDate": "2027-01-04",
-        "finalExamDate": "2027-01-14",
-        "midExamDetail": "Sunday, November 29, 2026 11:00 AM - 1:00 PM",
-        "classSchedules": [
-          {
-            "day": "SATURDAY",
-            "endTime": "13:50:00",
-            "startTime": "12:30:00"
-          },
-          {
-            "day": "THURSDAY",
-            "endTime": "13:50:00",
-            "startTime": "12:30:00"
-          }
-        ],
-        "classStartDate": "2026-10-03",
-        "midExamEndTime": "13:00:00",
-        "finalExamDetail": "Thursday, January 14, 2027 11:00 AM - 1:00 PM",
-        "finalExamEndTime": "13:00:00",
-        "midExamStartTime": "11:00:00",
-        "finalExamStartTime": "11:00:00"
-      },
-      "sectionType": "OTHER",
-      "semesterSessionId": 20263,
-      "courseName": "COMPUTER PROGRAMMING",
-      "prerequisiteCourses": null,
-      "labSchedules": [
-        {
-          "startTime": "14:00:00",
-          "endTime": "16:50:00",
-          "day": "SATURDAY"
-        }
-      ],
-      "labSectionId": 190870,
-      "labCourseCode": "EEE103L",
-      "labFaculties": "SMC",
-      "labName": "COMPUTER PROGRAMMING LABORATORY",
-      "labRoomName": "11F-39L",
-      "preRegLabSchedule": "SATURDAY(2:00 PM-4:50 PM-11F-39L)",
-      "preRegSchedule": "SATURDAY(12:30 PM-1:50 PM-11F-39L)\nTHURSDAY(12:30 PM-1:50 PM-11F-39L)"
     },
     {
       "academicDegree": "UNDERGRADUATE",
