@@ -5,7 +5,7 @@
     "midExamEndDate": "2026-11-29",
     "finalExamStartDate": "2026-12-28",
     "finalExamEndDate": "2027-01-15",
-    "lastUpdated": "2026-12-10T22:03:08.690793+00:00",
+    "lastUpdated": "2026-12-12T21:41:44.373982+00:00",
     "semester": "Fall2026",
     "sources": {
       "midterm": {
@@ -560,20 +560,6 @@
       "finalExamSource": "cdn"
     },
     {
-      "courseCode": "LAW301",
-      "sectionName": "02",
-      "sectionId": 189014,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-12",
-      "midExamTime": "16:30:00",
-      "midExamRoom": null,
-      "midExamSource": "cdn",
-      "finalExamDate": "2027-01-07",
-      "finalExamTime": "16:30:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
       "courseCode": "ECO101",
       "sectionName": "24",
       "sectionId": 189079,
@@ -696,6 +682,20 @@
       "midExamSource": "pdf",
       "finalExamDate": "2027-01-10",
       "finalExamTime": "11:00:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "LAW301",
+      "sectionName": "02",
+      "sectionId": 189014,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-12",
+      "midExamTime": "16:30:00",
+      "midExamRoom": null,
+      "midExamSource": "cdn",
+      "finalExamDate": "2027-01-07",
+      "finalExamTime": "16:30:00",
       "finalExamRoom": null,
       "finalExamSource": "cdn"
     },
