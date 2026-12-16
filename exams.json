@@ -5,7 +5,7 @@
     "midExamEndDate": "2026-11-29",
     "finalExamStartDate": "2026-12-28",
     "finalExamEndDate": "2027-01-15",
-    "lastUpdated": "2026-12-16T01:58:10.139707+00:00",
+    "lastUpdated": "2026-12-16T16:46:31.409182+00:00",
     "semester": "Fall2026",
     "sources": {
       "midterm": {
@@ -13230,20 +13230,6 @@
       "finalExamSource": "cdn"
     },
     {
-      "courseCode": "MKT422",
-      "sectionName": "01",
-      "sectionId": 190649,
-      "sectionType": "THEORY",
-      "midExamDate": "2026-11-23",
-      "midExamTime": "08:30-10:00",
-      "midExamRoom": "07B-13C",
-      "midExamSource": "pdf",
-      "finalExamDate": "2027-01-09",
-      "finalExamTime": "08:30:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
       "courseCode": "EEE241",
       "sectionName": "05",
       "sectionId": 190901,
@@ -15172,6 +15158,20 @@
       "midExamSource": "cdn",
       "finalExamDate": "2027-01-07",
       "finalExamTime": "14:00:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "MKT422",
+      "sectionName": "01",
+      "sectionId": 190649,
+      "sectionType": "THEORY",
+      "midExamDate": "2026-11-23",
+      "midExamTime": "08:30-10:00",
+      "midExamRoom": "07B-13C",
+      "midExamSource": "pdf",
+      "finalExamDate": "2027-01-09",
+      "finalExamTime": "08:30:00",
       "finalExamRoom": null,
       "finalExamSource": "cdn"
     },

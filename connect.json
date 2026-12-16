@@ -10,8 +10,8 @@
     "midExamEndDate": "2026-11-29",
     "finalExamStartDate": "2026-12-28",
     "finalExamEndDate": "2027-01-15",
-    "lastUpdated": "2026-12-16T01:58:09.465748+00:00",
-    "version": "2.161.0"
+    "lastUpdated": "2026-12-16T16:46:30.049387+00:00",
+    "version": "2.162.0"
   },
   "sections": [
     {
@@ -38833,28 +38833,28 @@
       "sectionSchedule": {
         "classPairId": null,
         "classSlotId": null,
-        "finalExamDate": "2027-01-09",
-        "finalExamStartTime": "08:30:00",
-        "finalExamEndTime": "10:30:00",
         "midExamDate": "2026-11-23",
-        "midExamStartTime": "08:30:00",
-        "midExamEndTime": "10:30:00",
-        "finalExamDetail": "Jan 9, 2027 8:30 AM - 10:30 AM",
-        "midExamDetail": "Nov 23, 2026 8:30 AM - 10:30 AM",
-        "classStartDate": "2026-10-03",
         "classEndDate": "2027-01-04",
+        "finalExamDate": "2027-01-09",
+        "midExamDetail": "Nov 23, 2026 8:30 AM - 10:30 AM",
         "classSchedules": [
           {
-            "startTime": "11:00:00",
+            "day": "THURSDAY",
             "endTime": "12:20:00",
-            "day": "THURSDAY"
+            "startTime": "11:00:00"
           },
           {
-            "startTime": "11:00:00",
+            "day": "SATURDAY",
             "endTime": "12:20:00",
-            "day": "SATURDAY"
+            "startTime": "11:00:00"
           }
-        ]
+        ],
+        "classStartDate": "2026-10-03",
+        "midExamEndTime": "10:30:00",
+        "finalExamDetail": "Jan 9, 2027 8:30 AM - 10:30 AM",
+        "finalExamEndTime": "10:30:00",
+        "midExamStartTime": "08:30:00",
+        "finalExamStartTime": "08:30:00"
       },
       "sectionType": "OTHER",
       "semesterSessionId": 20263,
@@ -55818,59 +55818,6 @@
     },
     {
       "academicDegree": "UNDERGRADUATE",
-      "capacity": 37,
-      "consumedSeat": 27,
-      "courseCode": "MKT422",
-      "courseCredit": 3,
-      "courseId": 1800,
-      "courseType": "THEORY",
-      "faculties": "PARV",
-      "parentSectionId": null,
-      "roomName": "07D-21C",
-      "roomNumber": "07D-21C",
-      "sectionId": 190649,
-      "sectionName": "01",
-      "sectionSchedule": {
-        "classPairId": null,
-        "classSlotId": null,
-        "finalExamDate": "2027-01-09",
-        "finalExamStartTime": "08:30:00",
-        "finalExamEndTime": "10:30:00",
-        "midExamDate": "2026-11-23",
-        "midExamStartTime": "08:30:00",
-        "midExamEndTime": "10:30:00",
-        "finalExamDetail": "Jan 9, 2027 8:30 AM - 10:30 AM",
-        "midExamDetail": "Nov 23, 2026 8:30 AM - 10:30 AM",
-        "classStartDate": "2026-10-03",
-        "classEndDate": "2027-01-04",
-        "classSchedules": [
-          {
-            "startTime": "09:30:00",
-            "endTime": "10:50:00",
-            "day": "THURSDAY"
-          },
-          {
-            "startTime": "09:30:00",
-            "endTime": "10:50:00",
-            "day": "SATURDAY"
-          }
-        ]
-      },
-      "sectionType": "OTHER",
-      "semesterSessionId": 20263,
-      "courseName": "SALES MANAGEMENT",
-      "prerequisiteCourses": "(BUS201 AND MKT301)",
-      "labSchedules": null,
-      "labSectionId": null,
-      "labCourseCode": null,
-      "labFaculties": null,
-      "labName": null,
-      "labRoomName": null,
-      "preRegLabSchedule": null,
-      "preRegSchedule": "THURSDAY(9:30 AM-10:50 AM-07D-21C)\nSATURDAY(9:30 AM-10:50 AM-07D-21C)"
-    },
-    {
-      "academicDegree": "UNDERGRADUATE",
       "capacity": 35,
       "consumedSeat": 34,
       "courseCode": "EEE241",
@@ -63973,6 +63920,59 @@
       "labRoomName": null,
       "preRegLabSchedule": null,
       "preRegSchedule": "THURSDAY(3:30 PM-4:50 PM-07B-16C)\nSATURDAY(3:30 PM-4:50 PM-07B-16C)"
+    },
+    {
+      "academicDegree": "UNDERGRADUATE",
+      "capacity": 37,
+      "consumedSeat": 27,
+      "courseCode": "MKT422",
+      "courseCredit": 3,
+      "courseId": 1800,
+      "courseType": "THEORY",
+      "faculties": "PARV",
+      "parentSectionId": null,
+      "roomName": "07D-21C",
+      "roomNumber": "07D-21C",
+      "sectionId": 190649,
+      "sectionName": "01",
+      "sectionSchedule": {
+        "classPairId": null,
+        "classSlotId": null,
+        "midExamDate": "2026-11-23",
+        "classEndDate": "2027-01-04",
+        "finalExamDate": "2027-01-09",
+        "midExamDetail": "Nov 23, 2026 8:30 AM - 10:30 AM",
+        "classSchedules": [
+          {
+            "day": "THURSDAY",
+            "endTime": "10:50:00",
+            "startTime": "09:30:00"
+          },
+          {
+            "day": "SATURDAY",
+            "endTime": "10:50:00",
+            "startTime": "09:30:00"
+          }
+        ],
+        "classStartDate": "2026-10-03",
+        "midExamEndTime": "10:30:00",
+        "finalExamDetail": "Jan 9, 2027 8:30 AM - 10:30 AM",
+        "finalExamEndTime": "10:30:00",
+        "midExamStartTime": "08:30:00",
+        "finalExamStartTime": "08:30:00"
+      },
+      "sectionType": "OTHER",
+      "semesterSessionId": 20263,
+      "courseName": "SALES MANAGEMENT",
+      "prerequisiteCourses": "(BUS201 AND MKT301)",
+      "labSchedules": null,
+      "labSectionId": null,
+      "labCourseCode": null,
+      "labFaculties": null,
+      "labName": null,
+      "labRoomName": null,
+      "preRegLabSchedule": null,
+      "preRegSchedule": "THURSDAY(9:30 AM-10:50 AM-07D-21C)\nSATURDAY(9:30 AM-10:50 AM-07D-21C)"
     },
     {
       "academicDegree": "UNDERGRADUATE",
