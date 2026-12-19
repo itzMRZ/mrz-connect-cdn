@@ -1,16 +1,16 @@
 {
   "metadata": {
     "firstSectionId": 192014,
-    "lastSectionId": 194455,
-    "totalSections": 1970,
+    "lastSectionId": 194532,
+    "totalSections": 1971,
     "totalConsumedSeats": 0,
-    "totalEmptySeats": 66996,
-    "totalCapacity": 66996,
+    "totalEmptySeats": 67034,
+    "totalCapacity": 67034,
     "midExamStartDate": "2027-03-01",
     "midExamEndDate": "2027-04-07",
     "finalExamStartDate": "2027-04-23",
     "finalExamEndDate": "2027-06-20",
-    "lastUpdated": "2026-12-18T11:08:38.473867+00:00"
+    "lastUpdated": "2026-12-19T11:35:41.922261+00:00"
   },
   "sections": [
     {
@@ -47918,8 +47918,8 @@
       "courseType": "THEORY",
       "faculties": "TBA",
       "parentSectionId": null,
-      "roomName": "AN1-03C",
-      "roomNumber": "AN1-03C",
+      "roomName": "07B-12C",
+      "roomNumber": "07B-12C",
       "sectionId": 192676,
       "sectionName": "46",
       "sectionSchedule": {
@@ -47959,7 +47959,7 @@
       "labName": null,
       "labRoomName": null,
       "preRegLabSchedule": null,
-      "preRegSchedule": "SATURDAY(3:30 PM-4:50 PM-AN1-03C)\nTHURSDAY(3:30 PM-4:50 PM-AN1-03C)"
+      "preRegSchedule": "SATURDAY(3:30 PM-4:50 PM-07B-12C)\nTHURSDAY(3:30 PM-4:50 PM-07B-12C)"
     },
     {
       "academicDegree": "UNDERGRADUATE",
@@ -48348,8 +48348,8 @@
       "courseType": "THEORY",
       "faculties": "AAR",
       "parentSectionId": null,
-      "roomName": "07D-19C",
-      "roomNumber": "07D-19C",
+      "roomName": "08D-14C",
+      "roomNumber": "08D-14C",
       "sectionId": 192014,
       "sectionName": "01",
       "sectionSchedule": {
@@ -48384,7 +48384,7 @@
       "labName": null,
       "labRoomName": null,
       "preRegLabSchedule": null,
-      "preRegSchedule": "SUNDAY(2:00 PM-4:50 PM-07D-19C)"
+      "preRegSchedule": "SUNDAY(2:00 PM-4:50 PM-08D-14C)"
     },
     {
       "academicDegree": "UNDERGRADUATE",
@@ -55513,8 +55513,8 @@
       "courseType": "THEORY",
       "faculties": "KSD",
       "parentSectionId": null,
-      "roomName": "10F-31C",
-      "roomNumber": "10F-31C",
+      "roomName": "AN2-07C",
+      "roomNumber": "AN2-07C",
       "sectionId": 192831,
       "sectionName": "03",
       "sectionSchedule": {
@@ -55554,7 +55554,7 @@
       "labName": null,
       "labRoomName": null,
       "preRegLabSchedule": null,
-      "preRegSchedule": "MONDAY(11:00 AM-12:20 PM-10F-31C)\nWEDNESDAY(11:00 AM-12:20 PM-10F-31C)"
+      "preRegSchedule": "MONDAY(11:00 AM-12:20 PM-AN2-07C)\nWEDNESDAY(11:00 AM-12:20 PM-AN2-07C)"
     },
     {
       "academicDegree": "UNDERGRADUATE",
@@ -80318,65 +80318,6 @@
     },
     {
       "academicDegree": "UNDERGRADUATE",
-      "capacity": 5,
-      "consumedSeat": 0,
-      "courseCode": "EEE476",
-      "courseCredit": 3,
-      "courseId": 1813,
-      "courseType": "THEORY",
-      "faculties": "MUNR",
-      "parentSectionId": null,
-      "roomName": "09A-03C",
-      "roomNumber": "09A-03C",
-      "sectionId": 194261,
-      "sectionName": "01",
-      "sectionSchedule": {
-        "classPairId": null,
-        "classSlotId": null,
-        "finalExamDate": "2027-05-10",
-        "finalExamStartTime": "14:00:00",
-        "finalExamEndTime": "16:00:00",
-        "midExamDate": "2027-03-22",
-        "midExamStartTime": "14:00:00",
-        "midExamEndTime": "16:00:00",
-        "finalExamDetail": "May 10, 2027 2:00 PM - 4:00 PM",
-        "midExamDetail": "Mar 22, 2027 2:00 PM - 4:00 PM",
-        "classStartDate": "2027-01-26",
-        "classEndDate": "2027-05-04",
-        "classSchedules": [
-          {
-            "startTime": "11:00:00",
-            "endTime": "12:20:00",
-            "day": "MONDAY"
-          },
-          {
-            "startTime": "11:00:00",
-            "endTime": "12:20:00",
-            "day": "WEDNESDAY"
-          }
-        ]
-      },
-      "sectionType": "OTHER",
-      "semesterSessionId": 20271,
-      "courseName": "IMAGE PROCESSING",
-      "prerequisiteCourses": "(EEE343 AND EEE343L) OR (EEE344 AND EEE343)",
-      "labSchedules": [
-        {
-          "startTime": "14:00:00",
-          "endTime": "16:50:00",
-          "day": "SUNDAY"
-        }
-      ],
-      "labSectionId": 194262,
-      "labCourseCode": "EEE476L",
-      "labFaculties": "TBA",
-      "labName": "IMAGE PROCESSING LAB",
-      "labRoomName": "AS2-20L",
-      "preRegLabSchedule": "SUNDAY(2:00 PM-4:50 PM-AS2-20L)",
-      "preRegSchedule": "MONDAY(11:00 AM-12:20 PM-09A-03C)\nWEDNESDAY(11:00 AM-12:20 PM-09A-03C)"
-    },
-    {
-      "academicDegree": "UNDERGRADUATE",
       "capacity": 30,
       "consumedSeat": 0,
       "courseCode": "EEE321L",
@@ -90985,6 +90926,124 @@
       "labRoomName": null,
       "preRegLabSchedule": null,
       "preRegSchedule": "SUNDAY(11:00 AM-12:20 PM-12A-12C)\nTUESDAY(11:00 AM-12:20 PM-12A-12C)"
+    },
+    {
+      "academicDegree": "UNDERGRADUATE",
+      "capacity": 38,
+      "consumedSeat": 0,
+      "courseCode": "CSE490C",
+      "courseCredit": 3,
+      "courseId": 2634,
+      "courseType": "THEORY",
+      "faculties": "SDAS",
+      "parentSectionId": null,
+      "roomName": "09H-32C",
+      "roomNumber": "09H-32C",
+      "sectionId": 194532,
+      "sectionName": "01",
+      "sectionSchedule": {
+        "classPairId": 2,
+        "classSlotId": 13094,
+        "finalExamDate": "2027-05-08",
+        "finalExamStartTime": "14:00:00",
+        "finalExamEndTime": "16:00:00",
+        "midExamDate": "2027-03-20",
+        "midExamStartTime": "14:00:00",
+        "midExamEndTime": "16:00:00",
+        "finalExamDetail": "Saturday, May 8, 2027 2:00 PM - 4:00 PM",
+        "midExamDetail": "Saturday, March 20, 2027 2:00 PM - 4:00 PM",
+        "classStartDate": "2027-01-26",
+        "classEndDate": "2027-05-04",
+        "classSchedules": [
+          {
+            "startTime": "14:00:00",
+            "endTime": "15:20:00",
+            "day": "SUNDAY"
+          },
+          {
+            "startTime": "14:00:00",
+            "endTime": "15:20:00",
+            "day": "TUESDAY"
+          }
+        ]
+      },
+      "sectionType": "OTHER",
+      "semesterSessionId": 20271,
+      "courseName": "QUANTUM COMPUTING III",
+      "prerequisiteCourses": null,
+      "labSchedules": [
+        {
+          "startTime": "14:00:00",
+          "endTime": "16:50:00",
+          "day": "THURSDAY"
+        }
+      ],
+      "labSectionId": 194533,
+      "labCourseCode": "CSE490CL",
+      "labFaculties": "TBA",
+      "labName": "QUANTUM COMPUTING III LAB",
+      "labRoomName": "09F-26L",
+      "preRegLabSchedule": "THURSDAY(2:00 PM-4:50 PM-09F-26L)",
+      "preRegSchedule": "SUNDAY(2:00 PM-3:20 PM-09H-32C)\nTUESDAY(2:00 PM-3:20 PM-09H-32C)"
+    },
+    {
+      "academicDegree": "UNDERGRADUATE",
+      "capacity": 5,
+      "consumedSeat": 0,
+      "courseCode": "EEE476",
+      "courseCredit": 3,
+      "courseId": 1813,
+      "courseType": "THEORY",
+      "faculties": "SDQ",
+      "parentSectionId": null,
+      "roomName": "10B-15C",
+      "roomNumber": "10B-15C",
+      "sectionId": 194261,
+      "sectionName": "02",
+      "sectionSchedule": {
+        "classPairId": null,
+        "classSlotId": null,
+        "finalExamDate": "2027-05-10",
+        "finalExamStartTime": "14:00:00",
+        "finalExamEndTime": "16:00:00",
+        "midExamDate": "2027-03-22",
+        "midExamStartTime": "14:00:00",
+        "midExamEndTime": "16:00:00",
+        "finalExamDetail": "May 10, 2027 2:00 PM - 4:00 PM",
+        "midExamDetail": "Mar 22, 2027 2:00 PM - 4:00 PM",
+        "classStartDate": "2027-01-26",
+        "classEndDate": "2027-05-04",
+        "classSchedules": [
+          {
+            "startTime": "11:00:00",
+            "endTime": "12:20:00",
+            "day": "SUNDAY"
+          },
+          {
+            "startTime": "11:00:00",
+            "endTime": "12:20:00",
+            "day": "TUESDAY"
+          }
+        ]
+      },
+      "sectionType": "OTHER",
+      "semesterSessionId": 20271,
+      "courseName": "IMAGE PROCESSING",
+      "prerequisiteCourses": "(EEE343 AND EEE343L) OR (EEE344 AND EEE343)",
+      "labSchedules": [
+        {
+          "startTime": "14:00:00",
+          "endTime": "16:50:00",
+          "day": "MONDAY"
+        }
+      ],
+      "labSectionId": 194262,
+      "labCourseCode": "EEE476L",
+      "labFaculties": "TBA",
+      "labName": "IMAGE PROCESSING LAB",
+      "labRoomName": "09B-10L",
+      "preRegLabSchedule": "MONDAY(2:00 PM-4:50 PM-09B-10L)",
+      "preRegSchedule": "SUNDAY(11:00 AM-12:20 PM-10B-15C)\nTUESDAY(11:00 AM-12:20 PM-10B-15C)"
     },
     {
       "academicDegree": "UNDERGRADUATE",

@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "totalExams": 1739,
+    "totalExams": 1740,
     "midExamStartDate": "2027-03-01",
     "midExamEndDate": "2027-04-07",
     "finalExamStartDate": "2027-04-23",
     "finalExamEndDate": "2027-06-20",
-    "lastUpdated": "2026-12-18T11:08:39.168962+00:00",
+    "lastUpdated": "2026-12-19T11:35:42.568250+00:00",
     "semester": "Spring2027",
     "sources": {
       "midterm": {
         "source": "cdn",
         "confirmed": false,
         "matchedEntries": 0,
-        "totalEntries": 1739,
+        "totalEntries": 1740,
         "updatedAt": null,
         "dataUrl": null
       },
@@ -20,7 +20,7 @@
         "source": "cdn",
         "confirmed": false,
         "matchedEntries": 0,
-        "totalEntries": 1739,
+        "totalEntries": 1740,
         "updatedAt": null,
         "dataUrl": null
       }
@@ -18774,20 +18774,6 @@
       "finalExamSource": "cdn"
     },
     {
-      "courseCode": "EEE476",
-      "sectionName": "01",
-      "sectionId": 194261,
-      "sectionType": "THEORY",
-      "midExamDate": "2027-03-22",
-      "midExamTime": "14:00:00",
-      "midExamRoom": null,
-      "midExamSource": "cdn",
-      "finalExamDate": "2027-05-10",
-      "finalExamTime": "14:00:00",
-      "finalExamRoom": null,
-      "finalExamSource": "cdn"
-    },
-    {
       "courseCode": "EEE369",
       "sectionName": "02",
       "sectionId": 194347,
@@ -20926,6 +20912,34 @@
       "midExamSource": "cdn",
       "finalExamDate": "2027-05-06",
       "finalExamTime": "08:30:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "CSE490C",
+      "sectionName": "01",
+      "sectionId": 194532,
+      "sectionType": "THEORY",
+      "midExamDate": "2027-03-20",
+      "midExamTime": "14:00:00",
+      "midExamRoom": null,
+      "midExamSource": "cdn",
+      "finalExamDate": "2027-05-08",
+      "finalExamTime": "14:00:00",
+      "finalExamRoom": null,
+      "finalExamSource": "cdn"
+    },
+    {
+      "courseCode": "EEE476",
+      "sectionName": "02",
+      "sectionId": 194261,
+      "sectionType": "THEORY",
+      "midExamDate": "2027-03-22",
+      "midExamTime": "14:00:00",
+      "midExamRoom": null,
+      "midExamSource": "cdn",
+      "finalExamDate": "2027-05-10",
+      "finalExamTime": "14:00:00",
       "finalExamRoom": null,
       "finalExamSource": "cdn"
     },
