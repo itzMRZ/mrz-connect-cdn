@@ -5,14 +5,14 @@
     "stableUrl": "https://connect-cdn.itzmrz.xyz/stable.json",
     "currentBackups": 1,
     "archivedBackups": 8,
-    "lastUpdated": "2026-12-22T13:36:19.542683+00:00",
+    "lastUpdated": "2026-12-25T13:11:07.785929+00:00",
     "cdnBaseUrl": "https://connect-cdn.itzmrz.xyz/backups"
   },
   "backups": [
     {
       "semester": "Spring2027",
-      "totalSections": 2021,
-      "backupTime": "2026-12-22T13:36:18.337391+00:00",
+      "totalSections": 2022,
+      "backupTime": "2026-12-25T13:11:06.375913+00:00",
       "cdnLink": "https://connect-cdn.itzmrz.xyz/backups/spring2027.json",
       "isCurrent": true,
       "filename": "spring2027.json"
