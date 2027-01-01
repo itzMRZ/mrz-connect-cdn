@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "totalBackups": 9,
+    "totalBackups": 7,
     "currentSemester": "Spring2027",
     "stableUrl": "https://connect-cdn.itzmrz.xyz/stable.json",
     "currentBackups": 1,
-    "archivedBackups": 8,
-    "lastUpdated": "2026-12-31T13:58:11.535252+00:00",
+    "archivedBackups": 6,
+    "lastUpdated": "2027-01-01T04:34:41.680324+00:00",
     "cdnBaseUrl": "https://connect-cdn.itzmrz.xyz/backups"
   },
   "backups": [
@@ -64,22 +64,6 @@
       "cdnLink": "https://connect-cdn.itzmrz.xyz/backups/spring2025.json",
       "isCurrent": false,
       "filename": "spring2025.json"
-    },
-    {
-      "semester": "Fall2024",
-      "totalSections": 2349,
-      "backupTime": "2026-02-07T13:25:00.210077+00:00",
-      "cdnLink": "https://connect-cdn.itzmrz.xyz/backups/fall2024.json",
-      "isCurrent": false,
-      "filename": "fall2024.json"
-    },
-    {
-      "semester": "Summer2024",
-      "totalSections": 497,
-      "backupTime": "2026-02-07T13:24:59.633747+00:00",
-      "cdnLink": "https://connect-cdn.itzmrz.xyz/backups/summer2024.json",
-      "isCurrent": false,
-      "filename": "summer2024.json"
     }
   ]
 }
